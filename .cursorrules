@@ -1,0 +1,23 @@
+{
+  "project": {
+    "name": "ContentInsight AI",
+    "description": "多平台内容AI分析工具",
+    "techStack": ["React", "TypeScript", "Hono.js", "Cloudflare Workers"]
+  },
+  "development": {
+    "frontend": {
+      "port": 5173,
+      "startCommand": "cd frontend && npm run dev"
+    },
+    "backend": {
+      "port": 8787,
+      "startCommand": "cd backend && npm run dev"
+    }
+  },
+  "codeStyle": {
+    "indent": 2,
+    "semicolons": true,
+    "singleQuote": true
+  }
+}
+
